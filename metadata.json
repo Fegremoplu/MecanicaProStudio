@@ -1,0 +1,8 @@
+{
+  "name": "MecánicaPro Studio",
+  "description": "Plataforma pública de ingeniería mecánica, cálculo automotriz, diagnóstico OBD-II, gestión de taller y tutoriales en YouTube para todas las plataformas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
